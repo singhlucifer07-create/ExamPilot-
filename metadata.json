@@ -1,0 +1,6 @@
+{
+  "name": "ExamPilot",
+  "description": "Smart study planner for students with automated scheduling, custom topic and exam tracking, calendar visualizer, and intelligent workload rescheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
